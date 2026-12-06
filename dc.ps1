@@ -1,0 +1,1 @@
+docker compose -f "$PSScriptRoot/infra/docker-compose.yml" --env-file "$PSScriptRoot/.env" @args
