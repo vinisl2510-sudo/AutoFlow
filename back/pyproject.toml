@@ -4,14 +4,14 @@ version = "0.1.0"
 description = "Motor de automação de workflows orientado a eventos"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi",
-    "uvicorn[standard]",
+    "fastapi~=0.166.0",
+    "uvicorn[standard]~=0.56.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "pytest",
-    "httpx",
+    "pytest>=9.2,<10",
+    "httpx2>=2.18,<3",
 ]
 
 [build-system]
